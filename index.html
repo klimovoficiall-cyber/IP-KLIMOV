@@ -3,60 +3,189 @@
 <head>
 <meta charset="utf-8">
 <meta name="google-site-verification" content="G6dnM66Bayus8taJyrN8fmtTCzlJ-HN8_wp-cGp-RKQ">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#080b18">
-<title>До Нового года 2027 ✨</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#080914">
+<meta name="description" content="Красивый новогодний обратный отсчёт до 2027 года. Москва.">
+<title>2027 — уже близко ✦</title>
 <style>
-*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;overflow-x:hidden;padding:22px;color:#f7f8ff;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:radial-gradient(ellipse at 50% 8%,#263c68 0,transparent 42%),radial-gradient(ellipse at 90% 90%,#42234e 0,transparent 34%),#080b18}
-body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.22;background-image:radial-gradient(#fff 1px,transparent 1px),radial-gradient(#9fbaff 1px,transparent 1px);background-size:83px 83px,127px 127px;background-position:0 0,40px 50px;animation:stars 18s linear infinite}
-@keyframes stars{to{background-position:0 166px,40px 304px}}
-#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:5}
-.card{position:relative;width:min(760px,100%);text-align:center;padding:clamp(28px,6vw,58px) 20px;border:1px solid #ffffff2b;border-radius:30px;background:linear-gradient(145deg,#ffffff1c,#ffffff08);box-shadow:0 25px 100px #0009,0 0 70px #779cff18,inset 0 1px #ffffff20;backdrop-filter:blur(18px);z-index:1}
-.pill{display:inline-flex;align-items:center;gap:8px;padding:8px 13px;border:1px solid #ffffff20;border-radius:999px;background:#ffffff0b;color:#c6d2f0;font-size:11px;letter-spacing:.16em;text-transform:uppercase}
-.dot{width:7px;height:7px;border-radius:50%;background:#a7f3d0;box-shadow:0 0 12px #a7f3d0;animation:pulse 1.6s infinite}
-@keyframes pulse{50%{opacity:.35;box-shadow:0 0 3px #a7f3d0}}
-h1{font-size:clamp(32px,7vw,58px);margin:18px 0 9px;letter-spacing:-.055em;line-height:1.04}.gradient{background:linear-gradient(100deg,#fff 15%,#c9d9ff 48%,#f4cfff 85%);background-clip:text;color:transparent}
-.sub{color:#aab8d8;margin-bottom:32px;font-size:14px}.timer{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
-.unit{padding:23px 8px 17px;border-radius:19px;background:linear-gradient(155deg,#ffffff17,#ffffff08);border:1px solid #ffffff1c;box-shadow:inset 0 1px #ffffff12}
-.num{font-variant-numeric:tabular-nums;font-size:clamp(35px,8vw,66px);font-weight:750;line-height:1;letter-spacing:-.045em;text-shadow:0 0 28px #b5caff24}
-.label{color:#aab8d8;margin-top:12px;font-size:11px;letter-spacing:.15em;text-transform:uppercase}
-.progress-wrap{margin:27px auto 0;max-width:520px;text-align:left}.progress-top{display:flex;justify-content:space-between;color:#9eaccb;font-size:12px;margin-bottom:9px}.track{height:5px;border-radius:20px;background:#ffffff18;overflow:hidden}.bar{height:100%;width:0;background:linear-gradient(90deg,#8cb5ff,#e2b7ff);border-radius:20px;box-shadow:0 0 15px #a8bfff;transition:width .5s}
-.actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:26px}.btn{border:1px solid #ffffff24;background:#ffffff12;color:#f4f6ff;padding:11px 17px;border-radius:999px;font:inherit;font-size:13px;cursor:pointer;transition:.2s}.btn:hover{background:#ffffff22;transform:translateY(-2px)}.btn.primary{background:#dce7ff;color:#111a31;border-color:#dce7ff;font-weight:700}
-.foot{color:#7786a8;font-size:12px;margin-top:25px}.done{display:none;font-size:clamp(24px,5vw,38px);margin-top:24px}
-@media(max-width:480px){.timer{gap:7px}.unit{padding:19px 3px 14px;border-radius:15px}.label{font-size:9px;letter-spacing:.07em}.card{padding-left:13px;padding-right:13px}.sub{margin-bottom:25px}}
-@media(prefers-reduced-motion:reduce){*,*:before{animation:none!important;transition:none!important}}
+:root{color-scheme:dark;--muted:#a5a9c2;--line:#ffffff1c}
+*{box-sizing:border-box}
+html{min-height:100%;background:#080914}
+body{margin:0;min-height:100svh;overflow-x:hidden;display:grid;place-items:center;padding:28px 18px;color:#f8f7ff;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;background:radial-gradient(ellipse at 50% -12%,#394879 0,transparent 48%),radial-gradient(ellipse at 4% 92%,#3b214e 0,transparent 34%),radial-gradient(ellipse at 100% 80%,#173b4a 0,transparent 35%),#080914}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.34;background-image:radial-gradient(1px 1px at 12% 18%,#fff 98%,transparent),radial-gradient(1.5px 1.5px at 76% 32%,#dce4ff 98%,transparent),radial-gradient(1px 1px at 43% 74%,#fff 98%,transparent),radial-gradient(1px 1px at 91% 83%,#fff 98%,transparent);background-size:230px 210px,310px 280px,190px 250px,270px 230px;animation:drift 45s linear infinite}
+@keyframes drift{to{background-position:0 210px,0 280px,0 250px,0 230px}}
+#sky{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:3}
+.shell{position:relative;z-index:2;width:min(850px,100%);padding:clamp(28px,6vw,62px);text-align:center;border:1px solid #ffffff20;border-radius:32px;background:linear-gradient(145deg,#ffffff17,#ffffff08 55%,#ffffff0b);box-shadow:0 32px 110px #0008,inset 0 1px #ffffff20,0 0 90px #9caeff0c;backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px)}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;padding:9px 14px;border:1px solid var(--line);border-radius:100px;background:#ffffff09;color:#c7cce1;font-size:11px;letter-spacing:.18em;text-transform:uppercase}
+.live{width:7px;height:7px;border-radius:50%;background:#a6f2cf;box-shadow:0 0 13px #a6f2cf;animation:pulse 1.8s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.35;box-shadow:0 0 3px #a6f2cf}}
+h1{margin:23px 0 10px;font-size:clamp(39px,8vw,76px);line-height:.98;letter-spacing:-.065em;font-weight:780}
+h1 span{display:block;background:linear-gradient(100deg,#fff 12%,#c9d8ff 48%,#f2caff 88%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.subtitle{margin:17px 0 36px;color:var(--muted);font-size:clamp(13px,2vw,15px);letter-spacing:.025em}
+.clock{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(7px,2vw,15px)}
+.tile{position:relative;overflow:hidden;padding:clamp(18px,3vw,27px) 7px 19px;border:1px solid #ffffff1a;border-radius:21px;background:linear-gradient(155deg,#ffffff14,#ffffff06);box-shadow:inset 0 1px #ffffff12}
+.tile:after{content:"";position:absolute;top:0;left:15%;right:15%;height:1px;background:linear-gradient(90deg,transparent,#ffffff70,transparent)}
+.value{font-size:clamp(36px,8vw,72px);font-weight:750;line-height:1;font-variant-numeric:tabular-nums;letter-spacing:-.055em;text-shadow:0 0 35px #c4d2ff25}
+.caption{margin-top:13px;color:#aeb6d1;font-size:10px;letter-spacing:.19em;text-transform:uppercase}
+.progress{max-width:570px;margin:30px auto 0}
+.progress-head{display:flex;justify-content:space-between;gap:12px;margin-bottom:10px;color:#9da7c5;font-size:11px;letter-spacing:.04em}
+.rail{height:4px;overflow:hidden;border-radius:20px;background:#ffffff18}
+.fill{height:100%;width:0;border-radius:20px;background:linear-gradient(90deg,#91baff,#d9aaff);box-shadow:0 0 16px #a9baff;transition:width .6s}
+.actions{display:flex;justify-content:center;flex-wrap:wrap;gap:11px;margin-top:30px}
+button{min-height:45px;padding:0 19px;border:1px solid #ffffff25;border-radius:100px;background:#ffffff0d;color:#f6f5ff;font:600 13px inherit;font-family:inherit;font-size:13px;cursor:pointer;transition:transform .2s,background .2s,border-color .2s}
+button:hover{transform:translateY(-2px);background:#ffffff19;border-color:#ffffff50}
+button:active{transform:scale(.97)}
+button:focus-visible{outline:2px solid #d5c6ff;outline-offset:4px}
+button.primary{border-color:#e4e6ff;background:linear-gradient(110deg,#e5eaff,#d9d4ff);color:#17172b;box-shadow:0 5px 25px #c6caff20}
+.note{min-height:22px;margin:23px auto 0;color:#9ba5c4;font-size:12px;line-height:1.6}
+.footer{margin-top:24px;color:#68718f;font-size:10px;letter-spacing:.16em;text-transform:uppercase}
+.finished{display:none;margin:23px 0 0;font-size:clamp(24px,5vw,39px);font-weight:750;letter-spacing:-.04em}
+@media(max-width:520px){body{padding:14px}.shell{padding:30px 14px 25px;border-radius:25px}.clock{gap:6px}.tile{border-radius:15px;padding:19px 3px 15px}.caption{font-size:8px;letter-spacing:.1em}.subtitle{margin-bottom:27px}.progress{margin-top:24px}.actions{gap:8px;margin-top:25px}button{padding:0 14px;font-size:12px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
 </style>
 </head>
 <body>
-<canvas id="fx"></canvas>
-<main class="card">
-<div class="pill"><span class="dot"></span> прямая трансляция ожидания</div>
-<h1><span class="gradient">До нового года</span><br>осталось ✨</h1>
-<div class="sub">Считаем секунды до 2027-го · Москва</div>
-<section class="timer" aria-label="Оставшееся время">
-<div class="unit"><div class="num" id="days">00</div><div class="label">дней</div></div>
-<div class="unit"><div class="num" id="hours">00</div><div class="label">часов</div></div>
-<div class="unit"><div class="num" id="minutes">00</div><div class="label">минут</div></div>
-<div class="unit"><div class="num" id="seconds">00</div><div class="label">секунд</div></div>
-</section>
-<div class="progress-wrap"><div class="progress-top"><span>Путь к 2027 году</span><span id="percent">0%</span></div><div class="track"><div class="bar" id="bar"></div></div></div>
-<div class="done" id="done">🎆 С Новым годом! 🎆</div>
-<div class="actions"><button class="btn primary" id="fire">Запустить салют ✨</button><button class="btn" id="wish">Случайное предсказание</button></div>
-<div class="foot" id="message">31 декабря 2026 · самое время загадать желание</div>
+<canvas id="sky" aria-hidden="true"></canvas>
+<main class="shell">
+  <div class="eyebrow"><span class="live"></span> обратный отсчёт · москва</div>
+  <h1><span>2027 уже</span> близко ✦</h1>
+  <p class="subtitle" id="subtitle">До нового года осталось совсем немного времени</p>
+  <section class="clock" aria-label="Оставшееся время">
+    <div class="tile"><div class="value" id="days">00</div><div class="caption">дней</div></div>
+    <div class="tile"><div class="value" id="hours">00</div><div class="caption">часов</div></div>
+    <div class="tile"><div class="value" id="minutes">00</div><div class="caption">минут</div></div>
+    <div class="tile"><div class="value" id="seconds">00</div><div class="caption">секунд</div></div>
+  </section>
+  <div class="progress">
+    <div class="progress-head"><span>До первой секунды 2027-го</span><span id="percent">0%</span></div>
+    <div class="rail"><div class="fill" id="fill"></div></div>
+  </div>
+  <div class="finished" id="finished">С новым 2027 годом! 🎆</div>
+  <div class="actions">
+    <button class="primary" id="launch">Запустить салют ✨</button>
+    <button id="wish">Поймать предсказание</button>
+  </div>
+  <div class="note" id="note" aria-live="polite">Пусть в новом году будет больше моментов, которые захочется запомнить.</div>
+  <div class="footer">31 декабря 2026 · one more moment</div>
 </main>
 <script>
-const target=new Date("2027-01-01T00:00:00+03:00").getTime();
-const start=new Date("2026-12-31T00:00:00+03:00").getTime();
-function tick(){let now=Date.now(),d=Math.max(0,target-now),v=[Math.floor(d/86400000),Math.floor(d/3600000)%24,Math.floor(d/60000)%60,Math.floor(d/1000)%60];["days","hours","minutes","seconds"].forEach((id,i)=>document.getElementById(id).textContent=String(v[i]).padStart(2,"0"));let p=Math.max(0,Math.min(100,(now-start)/(target-start)*100));document.getElementById("bar").style.width=p+"%";document.getElementById("percent").textContent=p.toFixed(1)+"%";if(d===0)document.getElementById("done").style.display="block"}
-tick();setInterval(tick,200);
-const canvas=document.getElementById("fx"),ctx=canvas.getContext("2d");let W,H,flakes=[],sparks=[];
-function resize(){W=canvas.width=innerWidth*devicePixelRatio;H=canvas.height=innerHeight*devicePixelRatio;canvas.style.width=innerWidth+"px";canvas.style.height=innerHeight+"px";ctx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0);W=innerWidth;H=innerHeight;flakes=Array.from({length:Math.min(100,Math.floor(W/8))},()=>({x:Math.random()*W,y:Math.random()*H,r:Math.random()*2+0.6,s:Math.random()*1.1+.35,w:Math.random()*1.2-.6}))}
-addEventListener("resize",resize);resize();
-function burst(x,y){for(let i=0;i<85;i++){let a=Math.random()*Math.PI*2,s=Math.random()*4+1.2;sparks.push({x,y,vx:Math.cos(a)*s,vy:Math.sin(a)*s,life:55+Math.random()*25,max:80,r:Math.random()*2+1,h:Math.random()*70+205})}}
-function animate(){ctx.clearRect(0,0,W,H);ctx.fillStyle="#ffffff";for(const f of flakes){f.y+=f.s;f.x+=f.w+Math.sin(f.y*.012)*.25;if(f.y>H+5){f.y=-5;f.x=Math.random()*W}if(f.x<0)f.x=W;if(f.x>W)f.x=0;ctx.globalAlpha=.35+f.r*.2;ctx.beginPath();ctx.arc(f.x,f.y,f.r,0,Math.PI*2);ctx.fill()}ctx.globalAlpha=1;
-sparks=sparks.filter(s=>s.life>0);for(const s of sparks){s.x+=s.vx;s.y+=s.vy;s.vy+=.045;s.vx*=.985;s.vy*=.985;s.life--;ctx.globalAlpha=Math.max(0,s.life/s.max);ctx.fillStyle="hsl("+s.h+" 95% 75%)";ctx.beginPath();ctx.arc(s.x,s.y,s.r,0,Math.PI*2);ctx.fill()}ctx.globalAlpha=1;requestAnimationFrame(animate)}
-animate();document.getElementById("fire").onclick=()=>{burst(W*(.2+Math.random()*.6),H*(.18+Math.random()*.45));setTimeout(()=>burst(W*(.2+Math.random()*.6),H*(.18+Math.random()*.45)),220)};
-const wishes=["В новом году тебя ждёт что-то неожиданно хорошее.","Пусть одна большая цель наконец станет реальностью.","В 2027-м будет больше поводов собой гордиться.","Самое интересное событие года ещё впереди.","Пусть рядом будут правильные люди и хорошие моменты.","Новый год — чистый лист. Заполни его по-своему."];
-document.getElementById("wish").onclick=()=>{document.getElementById("message").textContent="✦ "+wishes[Math.floor(Math.random()*wishes.length)]};
+(() => {
+  "use strict";
+  const target = new Date("2027-01-01T00:00:00+03:00").getTime();
+  const yearStart = new Date("2026-01-01T00:00:00+03:00").getTime();
+  const $ = id => document.getElementById(id);
+  const two = n => String(n).padStart(2, "0");
+  function updateClock() {
+    const now = Date.now(), left = Math.max(0, target - now);
+    $("days").textContent = two(Math.floor(left / 86400000));
+    $("hours").textContent = two(Math.floor(left / 3600000) % 24);
+    $("minutes").textContent = two(Math.floor(left / 60000) % 60);
+    $("seconds").textContent = two(Math.floor(left / 1000) % 60);
+    const progress = Math.max(0, Math.min(100, (now - yearStart) / (target - yearStart) * 100));
+    $("fill").style.width = progress + "%";
+    $("percent").textContent = progress.toFixed(2).replace(".", ",") + "%";
+    if (!left) {
+      $("finished").style.display = "block";
+      $("subtitle").textContent = "Началась новая глава. С новым годом!";
+      if (!updateClock.done) { updateClock.done = true; fireworks(5); }
+    }
+  }
+  updateClock(); setInterval(updateClock, 250);
+
+  // Canvas uses CSS-pixel coordinates, with a capped device scale for crisp and smooth animation.
+  const canvas = $("sky"), ctx = canvas.getContext("2d", { alpha: true });
+  let width = 0, height = 0, dpr = 1, rockets = [], particles = [], lastAuto = 0;
+  const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function resize() {
+    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    width = innerWidth; height = innerHeight;
+    canvas.width = Math.round(width * dpr); canvas.height = Math.round(height * dpr);
+    canvas.style.width = width + "px"; canvas.style.height = height + "px";
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  }
+  addEventListener("resize", resize, { passive: true }); resize();
+
+  const palette = [[255,220,145],[157,205,255],[255,157,205],[186,255,207],[222,184,255],[255,246,210]];
+  function launchRocket(x = width * (.18 + Math.random() * .64), yTarget = height * (.16 + Math.random() * .36)) {
+    if (rockets.length > 9) return;
+    const color = palette[Math.floor(Math.random() * palette.length)];
+    rockets.push({ x, y: height + 8, vx: (Math.random() - .5) * 1.2, vy: -(8.2 + Math.random() * 2.2), target: yTarget, color, trail: [] });
+  }
+  function explode(x, y, color, count = 100) {
+    const [r,g,b] = color, offset = Math.random() * Math.PI * 2;
+    const shape = Math.random();
+    for (let i = 0; i < count; i++) {
+      const angle = offset + i / count * Math.PI * 2 + (Math.random() - .5) * .09;
+      const speed = (shape < .22 ? 2.1 : 1.2) + Math.random() * (shape < .22 ? 2.8 : 3.9);
+      particles.push({ x, y, vx: Math.cos(angle) * speed, vy: Math.sin(angle) * speed, life: 75 + Math.random() * 42, max: 117, size: .8 + Math.random() * 1.7, color: [r,g,b], drag: .982 + Math.random() * .012, twinkle: Math.random() });
+    }
+    // A small bright centre flash.
+    particles.push({ x, y, vx: 0, vy: 0, life: 9, max: 9, size: 13, color: [r,g,b], drag: 1, flash: true });
+  }
+  function fireworks(amount = 3) {
+    for (let i = 0; i < amount; i++) {
+      const x = width * (.16 + (i + Math.random() * .7) / amount * .68);
+      launchRocket(x, height * (.13 + Math.random() * .34));
+    }
+  }
+  $("launch").addEventListener("click", () => { fireworks(5); $("note").textContent = "Загадывай желание — этот салют для тебя ✨"; });
+  const wishes = [
+    "Пусть одна большая цель станет реальностью.",
+    "Побольше спокойных дней и неожиданных хороших новостей.",
+    "Пусть рядом окажутся люди, с которыми легко.",
+    "В новом году будет повод чаще собой гордиться.",
+    "Пусть всё задуманное постепенно сложится.",
+    "Самое интересное приключение ещё впереди.",
+    "Пусть 2027-й принесёт больше свободы для новых идей."
+  ];
+  let previousWish = -1;
+  $("wish").addEventListener("click", () => {
+    let index; do { index = Math.floor(Math.random() * wishes.length); } while (index === previousWish);
+    previousWish = index; $("note").textContent = "✦ " + wishes[index];
+  });
+  canvas.addEventListener("pointerdown", e => {
+    if (reduceMotion) return;
+    launchRocket(e.clientX, Math.max(65, e.clientY - 80));
+  });
+
+  let previous = 0;
+  function frame(time) {
+    const dt = Math.min(2, (time - (previous || time)) / 16.67); previous = time;
+    ctx.clearRect(0, 0, width, height);
+    // Launches leave a fading, tapered trail.
+    for (let i = rockets.length - 1; i >= 0; i--) {
+      const r = rockets[i]; r.x += r.vx * dt; r.y += r.vy * dt;
+      r.vy += .075 * dt; r.trail.push({x:r.x,y:r.y});
+      if (r.trail.length > 9) r.trail.shift();
+      for (let j = 0; j < r.trail.length; j++) {
+        const p = r.trail[j], alpha = (j + 1) / r.trail.length * .62;
+        ctx.fillStyle = `rgba(${r.color[0]},${r.color[1]},${r.color[2]},${alpha})`;
+        ctx.beginPath(); ctx.arc(p.x,p.y,1 + j / r.trail.length * 1.1,0,Math.PI*2); ctx.fill();
+      }
+      ctx.fillStyle = "#fff8e9"; ctx.shadowBlur = 12; ctx.shadowColor = "white";
+      ctx.beginPath(); ctx.arc(r.x,r.y,2,0,Math.PI*2); ctx.fill(); ctx.shadowBlur = 0;
+      if (r.y <= r.target || r.vy >= -1) { explode(r.x,r.y,r.color,90 + Math.floor(Math.random()*35)); rockets.splice(i,1); }
+    }
+    for (let i = particles.length - 1; i >= 0; i--) {
+      const p = particles[i]; p.x += p.vx * dt; p.y += p.vy * dt;
+      p.vx *= Math.pow(p.drag,dt); p.vy = p.vy * Math.pow(p.drag,dt) + (p.flash ? 0 : .055 * dt);
+      p.life -= dt;
+      if (p.life <= 0) { particles.splice(i,1); continue; }
+      const fade = Math.min(1,p.life / (p.flash ? 9 : 27));
+      const twinkle = p.twinkle && Math.sin(time * .025 + p.twinkle * 40) > .82 ? .35 : 1;
+      const [r,g,b] = p.color;
+      ctx.globalAlpha = fade * twinkle;
+      if (p.flash) { ctx.shadowBlur = 28; ctx.shadowColor = `rgb(${r},${g},${b})`; }
+      else { ctx.shadowBlur = 7; ctx.shadowColor = `rgb(${r},${g},${b})`; }
+      ctx.fillStyle = p.flash ? `rgba(${r},${g},${b},.8)` : `rgb(${r},${g},${b})`;
+      ctx.beginPath(); ctx.arc(p.x,p.y,p.size * (p.flash ? fade : 1),0,Math.PI*2); ctx.fill();
+      ctx.shadowBlur = 0; ctx.globalAlpha = 1;
+    }
+    if (!reduceMotion && time - lastAuto > 4800 && Math.random() > .985) { launchRocket(); lastAuto = time; }
+    requestAnimationFrame(frame);
+  }
+  if (!reduceMotion) requestAnimationFrame(frame);
+})();
 </script>
-</body></html>
+</body>
+</html>
